@@ -1,0 +1,10 @@
+Tesseract 5.3.4; 4 file(s) from sample_invoices
+  invoice-101.png              valid         inserted
+  invoice-101-copy.png         duplicate     linked_duplicate
+  invoice-102.png              valid         inserted
+  invoice-103-review.png       needs_review  stored_for_review
+      - [invoice_date] MISSING_FIELD: required field is missing (value was '[not supplied]')
+      - [total] LOW_OCR_CONFIDENCE: OCR read '1170.00' with confidence 14 (threshold 70); value may be wrong
+      - [total] TOTAL_MISMATCH: subtotal + tax = 1180.00 but total = 1170.00
+Summary: 2 valid, 1 duplicate scan(s), 1 need review, 0 error(s); 2 invoice(s) inserted this run
+Report: sample_output/report.json   Database: sample_output/invoices.db
